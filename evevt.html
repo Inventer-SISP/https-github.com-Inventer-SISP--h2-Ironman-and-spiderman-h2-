@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<title>A creepy story</title>
+<style>
+    body.dark{
+color: antiquewhite;
+background-color: black;
+    }
+    button{
+display: block;
+margin: 5px;
+
+    }
+    .textentry{
+margin-top: 12px;
+margin-bottom: 15px;
+    }
+</style>
+</head>
+<body>
+<h1>The basement</h1>
+<p id="story">I have to find my friend and he is hiding in the basement</p>
+<button onclick="GoDark()">get in the mood</button>
+<div class="textentry">type your name here if you dare <input type="text" id ="name"></div>
+<button onclick="typeandscream()">please don't click me</button>
+<button onclick="finishThestory()">tell me what heppend</button>
+<script>
+    function typeandscream() {
+        var personname=
+        document.getElementById("name").value;
+        alert("I told you must not do that"+personname);
+
+    }
+    function GoDark () {
+        document.body.className="dark"
+    }
+    function finishThestory( ) {
+document.getElementById("story").innerHTML="so I carefully search the dump dungon there you are!";}
+
+
+</script>
+</body>
+</html>
+    
